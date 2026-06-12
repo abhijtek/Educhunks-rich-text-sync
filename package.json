@@ -1,8 +1,16 @@
 {
   "name": "educhunks-rich-text-sync",
   "version": "1.0.0",
+  "description": "React and Tailwind iframe rich text editor sync using window.postMessage.",
   "private": true,
   "type": "module",
+  "keywords": [
+    "react",
+    "tailwind",
+    "iframe",
+    "postmessage",
+    "rich-text-editor"
+  ],
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
